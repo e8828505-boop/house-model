@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Как заработать на ставках — Marco Reus</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial' font-size='13' font-weight='700' fill='%23d8b25e' text-anchor='middle'%3EMR%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="book">
+<meta property="og:title" content="Как заработать на ставках — Marco Reus">
+<meta property="og:description" content="От лудомана с опытом 8 лет. Мой путь. Мои ошибки. Моя система.">
+<meta property="og:image" content="images/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Книга Marco Reus: восемь лет лудомании, разобранные по цифрам. Мой путь. Мои ошибки. Моя система.">
+<meta name="theme-color" content="#000000">
+<style>
+:root{
+  --bg:#000;
+  --bg-soft:#08080a;
+  --panel:#101013;
+  --panel-2:#16161a;
+  --text:#f5f5f7;
+  --muted:#8b8b93;
+  --muted-2:#5f5f68;
+  --gold:#d8b25e;
+  --gold-lt:#f2dca4;
+  --line:rgba(255,255,255,.09);
+  --line-soft:rgba(255,255,255,.055);
+  --ease:cubic-bezier(.16,1,.3,1);
+  --r:24px;
+  --maxw:1200px;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Inter,system-ui,"Segoe UI",Roboto,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  letter-spacing:-.011em;
+  line-height:1.5;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:var(--gold);color:#000}
+
+/* ---------- nav ---------- */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  height:52px;
+  background:rgba(0,0,0,.55);
+  backdrop-filter:saturate(180%) blur(22px);
+  -webkit-backdrop-filter:saturate(180%) blur(22px);
+  border-bottom:1px solid transparent;
+  transition:border-color .4s var(--ease),background .4s var(--ease);
+}
+.nav.scrolled{border-bottom-color:var(--line-soft);background:rgba(4,4,6,.78)}
+.nav-inner{
+  max-width:var(--maxw);margin:0 auto;height:100%;
+  padding:0 clamp(18px,4vw,40px);
+  display:flex;align-items:center;justify-content:space-between;gap:24px;
+}
+.brand{
+  font-size:12px;font-weight:600;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--text);white-space:nowrap;
+}
+.brand span{color:var(--gold)}
+.nav-links{display:flex;gap:30px;font-size:12.5px;color:var(--muted)}
+.nav-links a{transition:color .25s}
+.nav-links a:hover{color:var(--text)}
+.nav-cta{
+  font-size:12.5px;font-weight:500;
+  padding:7px 15px;border-radius:100px;
+  background:var(--text);color:#000;
+  transition:transform .3s var(--ease),opacity .3s,background .3s;
+}
+.nav-cta:hover{transform:scale(1.04);background:#fff}
+@media(max-width:780px){.nav-links{display:none}}
+
+/* ---------- layout ---------- */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+section{position:relative}
+.eyebrow{
+  font-size:11.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--gold);margin:0 0 22px;
+}
+.h2{
+  font-size:clamp(34px,5.4vw,68px);
+  line-height:1.03;letter-spacing:-.035em;font-weight:600;
+  margin:0 0 22px;
+}
+.lead{
+  font-size:clamp(16px,1.55vw,20px);
+  line-height:1.55;color:var(--muted);font-weight:400;
+  max-width:620px;margin:0;
+}
+.gold{
+  background:linear-gradient(100deg,#8f7434 0%,var(--gold-lt) 38%,var(--gold) 62%,#9a7c3a 100%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+}
+.hr{height:1px;background:var(--line-soft);border:0;margin:0}
+
+/* ---------- hero ---------- */
+.hero{
+  min-height:100svh;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:120px 0 0;
+  text-align:center;
+  position:relative;overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;left:50%;top:22%;translate:-50% 0;
+  width:1100px;height:1100px;border-radius:50%;
+  background:radial-gradient(circle,rgba(216,178,94,.16) 0%,rgba(216,178,94,.05) 34%,transparent 66%);
+  filter:blur(10px);pointer-events:none;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 55%,#000 96%);
+  pointer-events:none;z-index:2;
+}
+.hero-inner{position:relative;z-index:3;width:100%}
+.hero .eyebrow{margin-bottom:26px}
+.hero h1{
+  font-size:clamp(42px,7.6vw,104px);
+  line-height:.95;letter-spacing:-.045em;font-weight:600;
+  margin:0 auto;max-width:14ch;
+}
+.hero .sub{
+  margin:26px auto 0;max-width:600px;
+  font-size:clamp(15px,1.5vw,19px);line-height:1.6;color:var(--muted);
+}
+.hero .sub em{font-style:normal;color:#cfcfd4}
+.hero-actions{
+  display:flex;gap:12px;justify-content:center;flex-wrap:wrap;
+  margin-top:34px;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  height:50px;padding:0 30px;border-radius:100px;
+  font-size:15px;font-weight:500;letter-spacing:-.01em;
+  transition:transform .35s var(--ease),background .3s,color .3s,border-color .3s,box-shadow .35s;
+  will-change:transform;
+}
+.btn-primary{
+  background:linear-gradient(180deg,#f7e3b3,#d8b25e);
+  color:#1a1408;
+  box-shadow:0 10px 34px -12px rgba(216,178,94,.7);
+}
+.btn-primary:hover{transform:translateY(-2px) scale(1.015);box-shadow:0 16px 44px -12px rgba(216,178,94,.85)}
+.btn-ghost{color:var(--text);border:1px solid rgba(255,255,255,.16)}
+.btn-ghost:hover{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.3)}
+.hero-meta{
+  margin-top:22px;font-size:12.5px;color:var(--muted-2);
+  letter-spacing:.02em;
+}
+.hero-meta span{margin:0 9px;opacity:.5}
+
+.cover-stage{
+  position:relative;z-index:3;
+  margin-top:clamp(38px,6vw,64px);
+  width:min(420px,74vw);
+  perspective:1200px;
+}
+.cover-stage img{
+  width:100%;height:auto;border-radius:4px;
+  box-shadow:
+    0 2px 4px rgba(0,0,0,.6),
+    0 20px 40px -12px rgba(0,0,0,.8),
+    0 60px 120px -30px rgba(0,0,0,.95),
+    0 0 0 1px rgba(255,255,255,.07);
+  transform:rotateX(3deg);
+  animation:float 9s ease-in-out infinite;
+}
+@keyframes float{
+  0%,100%{transform:rotateX(3deg) translateY(0)}
+  50%{transform:rotateX(3deg) translateY(-12px)}
+}
+.cover-glow{
+  position:absolute;left:50%;top:50%;translate:-50% -50%;
+  width:130%;height:90%;border-radius:50%;z-index:-1;
+  background:radial-gradient(ellipse,rgba(216,178,94,.3),transparent 62%);
+  filter:blur(46px);
+}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .cover-stage img{animation:none}
+  html{scroll-behavior:auto}
+}
+
+/* ---------- statement ---------- */
+.statement{
+  padding:clamp(90px,12vw,160px) 0 clamp(60px,8vw,90px);
+  text-align:center;
+}
+.quote{
+  font-size:clamp(24px,3.6vw,46px);
+  line-height:1.24;letter-spacing:-.03em;font-weight:500;
+  max-width:19ch;margin:0 auto;
+  color:#ececed;
+}
+.quote-by{
+  margin-top:30px;font-size:12.5px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--muted-2);
+}
+
+/* ---------- three pillars ---------- */
+.pillars{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1px;
+  background:var(--line-soft);
+  border-top:1px solid var(--line-soft);
+  border-bottom:1px solid var(--line-soft);
+  margin-top:clamp(60px,8vw,110px);
+}
+.pillar{
+  background:var(--bg);
+  padding:clamp(32px,4vw,52px) clamp(22px,2.6vw,36px);
+  min-height:340px;
+  display:flex;flex-direction:column;
+  transition:background .5s var(--ease);
+}
+.pillar:hover{background:var(--bg-soft)}
+.pillar .num{
+  font-size:11.5px;letter-spacing:.2em;color:var(--gold);
+  font-weight:600;margin-bottom:auto;
+}
+.pillar h3{
+  font-size:clamp(22px,2.4vw,29px);letter-spacing:-.03em;font-weight:600;
+  margin:36px 0 14px;line-height:1.1;
+}
+.pillar p{
+  font-size:14.5px;line-height:1.62;color:var(--muted);margin:0;
+}
+@media(max-width:860px){
+  .pillars{grid-template-columns:1fr}
+  .pillar{min-height:0}
+}
+
+/* ---------- numbers ---------- */
+.numbers{padding:clamp(80px,10vw,130px) 0}
+.numbers-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(24px,3vw,40px);
+}
+.stat .v{
+  font-size:clamp(38px,5.6vw,70px);font-weight:600;letter-spacing:-.045em;
+  line-height:1;margin-bottom:12px;
+}
+.stat .k{font-size:13px;line-height:1.45;color:var(--muted);max-width:20ch}
+@media(max-width:760px){
+  .numbers-grid{grid-template-columns:repeat(2,1fr);gap:34px 24px}
+}
+</style>
+<style>
+/* ---------- book / modes ---------- */
+.modes{padding:clamp(70px,9vw,120px) 0}
+.mode-row{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(40px,6vw,90px);
+  align-items:center;
+  padding:clamp(50px,7vw,90px) 0;
+  border-top:1px solid var(--line-soft);
+}
+.mode-row:first-of-type{border-top:0;padding-top:0}
+.mode-row.flip .mode-copy{order:2}
+.mode-copy h3{
+  font-size:clamp(28px,3.6vw,46px);line-height:1.06;letter-spacing:-.035em;
+  font-weight:600;margin:0 0 20px;
+}
+.mode-copy p{font-size:15.5px;line-height:1.66;color:var(--muted);margin:0 0 18px;max-width:46ch}
+.mode-visual{
+  position:relative;border-radius:var(--r);
+  background:linear-gradient(160deg,#141418,#0a0a0c 62%);
+  border:1px solid var(--line-soft);
+  aspect-ratio:4/3;
+  display:flex;align-items:center;justify-content:center;
+  overflow:hidden;
+}
+.mode-visual::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 50% 0%,rgba(216,178,94,.14),transparent 62%);
+}
+.term{
+  font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,monospace;
+  font-size:clamp(10px,1.15vw,13px);line-height:2.1;
+  color:#9a9aa2;padding:24px;width:100%;position:relative;z-index:2;
+}
+.term .g{color:var(--gold-lt)}
+.term .w{color:#f2f2f4}
+.term .r{color:#c96a5c}
+.term .d{color:#4a4a52}
+.big-num{
+  position:relative;z-index:2;text-align:center;
+}
+.big-num .v{
+  font-size:clamp(64px,11vw,130px);font-weight:600;letter-spacing:-.06em;line-height:.85;
+}
+.big-num .k{
+  margin-top:16px;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-2);
+}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chip{
+  font-size:12.5px;padding:7px 14px;border-radius:100px;
+  border:1px solid var(--line);color:var(--muted);
+}
+@media(max-width:860px){
+  .mode-row{grid-template-columns:1fr;gap:32px}
+  .mode-row.flip .mode-copy{order:0}
+}
+
+/* ---------- contents ---------- */
+.contents{padding:clamp(80px,10vw,130px) 0}
+.toc{
+  margin-top:clamp(40px,5vw,60px);
+  border-top:1px solid var(--line-soft);
+}
+.toc-item{border-bottom:1px solid var(--line-soft)}
+.toc-head{
+  width:100%;display:flex;align-items:baseline;gap:20px;
+  padding:24px 4px;text-align:left;
+  transition:padding-left .4s var(--ease);
+}
+.toc-head:hover{padding-left:14px}
+.toc-n{
+  font-size:11.5px;letter-spacing:.14em;color:var(--gold);
+  font-variant-numeric:tabular-nums;min-width:24px;flex:none;
+}
+.toc-t{
+  font-size:clamp(16px,1.9vw,21px);letter-spacing:-.02em;font-weight:500;
+  flex:1;
+}
+.toc-plus{
+  flex:none;width:18px;height:18px;position:relative;opacity:.5;
+  transition:transform .45s var(--ease),opacity .3s;
+}
+.toc-plus::before,.toc-plus::after{
+  content:"";position:absolute;left:50%;top:50%;translate:-50% -50%;
+  background:currentColor;border-radius:2px;
+}
+.toc-plus::before{width:13px;height:1.5px}
+.toc-plus::after{width:1.5px;height:13px;transition:opacity .3s}
+.toc-item.open .toc-plus{transform:rotate(180deg);opacity:1}
+.toc-item.open .toc-plus::after{opacity:0}
+.toc-body{
+  overflow:hidden;max-height:0;
+  transition:max-height .55s var(--ease);
+}
+.toc-body p{
+  margin:0;padding:0 4px 26px 44px;
+  font-size:14.5px;line-height:1.68;color:var(--muted);max-width:72ch;
+}
+
+/* ---------- formats ---------- */
+.formats{padding:clamp(80px,10vw,130px) 0;text-align:center}
+.formats .lead{margin:0 auto}
+.cards{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+  margin-top:clamp(44px,6vw,70px);text-align:left;
+}
+.card{
+  position:relative;border-radius:var(--r);
+  background:linear-gradient(175deg,#131317,#0b0b0d 70%);
+  border:1px solid var(--line-soft);
+  padding:clamp(26px,3vw,36px);
+  display:flex;flex-direction:column;
+  transition:transform .5s var(--ease),border-color .4s,background .5s;
+}
+.card:hover{transform:translateY(-5px);border-color:rgba(255,255,255,.16)}
+.card.best{
+  border-color:rgba(216,178,94,.42);
+  background:linear-gradient(175deg,#1b1710,#0b0b0d 72%);
+}
+.card.best::before{
+  content:"Выбор читателей";
+  position:absolute;top:-11px;left:50%;translate:-50% 0;
+  font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+  background:linear-gradient(180deg,#f7e3b3,#d8b25e);color:#1a1408;
+  padding:5px 13px;border-radius:100px;font-weight:600;white-space:nowrap;
+}
+.card h4{font-size:19px;font-weight:600;letter-spacing:-.02em;margin:0 0 8px}
+.card .desc{font-size:13.5px;color:var(--muted);margin:0 0 26px;line-height:1.55}
+.card .price{
+  font-size:clamp(30px,3.4vw,40px);font-weight:600;letter-spacing:-.04em;
+  line-height:1;margin-bottom:4px;
+}
+.card .price small{font-size:14px;font-weight:400;color:var(--muted-2);letter-spacing:0;margin-left:4px}
+.card ul{list-style:none;padding:0;margin:26px 0 0;border-top:1px solid var(--line-soft);padding-top:22px;flex:1}
+.card li{
+  font-size:13.5px;color:var(--muted);padding:7px 0 7px 22px;position:relative;line-height:1.5;
+}
+.card li::before{
+  content:"";position:absolute;left:2px;top:14px;width:9px;height:5px;
+  border-left:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);
+  transform:rotate(-45deg);
+}
+.card .btn{margin-top:auto;width:100%}
+.card .btn-row{margin-top:26px}
+@media(max-width:900px){.cards{grid-template-columns:1fr;max-width:440px;margin-left:auto;margin-right:auto}}
+
+/* ---------- reviews ---------- */
+.reviews{padding:clamp(80px,10vw,130px) 0;border-top:1px solid var(--line-soft)}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:clamp(40px,5vw,60px)}
+.rev{
+  border:1px solid var(--line-soft);border-radius:var(--r);
+  padding:clamp(24px,2.8vw,32px);
+  background:linear-gradient(180deg,rgba(255,255,255,.022),transparent);
+  display:flex;flex-direction:column;
+}
+.rev p{font-size:14.5px;line-height:1.68;color:#d5d5da;margin:0 0 24px;flex:1}
+.rev .who{font-size:12.5px;color:var(--muted-2);letter-spacing:.02em}
+.rev .who b{color:#c8c8ce;font-weight:500;display:block;margin-bottom:2px;font-size:13px}
+@media(max-width:900px){.rev-grid{grid-template-columns:1fr}}
+
+/* ---------- faq ---------- */
+.faq{padding:clamp(80px,10vw,130px) 0;border-top:1px solid var(--line-soft)}
+.faq-list{margin-top:clamp(36px,4vw,54px);max-width:820px}
+.faq-item{border-bottom:1px solid var(--line-soft)}
+.faq-q{
+  width:100%;display:flex;align-items:flex-start;justify-content:space-between;gap:24px;
+  padding:24px 0;text-align:left;
+  font-size:clamp(15px,1.7vw,18px);font-weight:500;letter-spacing:-.015em;line-height:1.4;
+}
+.faq-ic{
+  flex:none;width:15px;height:15px;position:relative;margin-top:5px;opacity:.45;
+  transition:transform .45s var(--ease),opacity .3s;
+}
+.faq-ic::before,.faq-ic::after{
+  content:"";position:absolute;left:50%;top:50%;translate:-50% -50%;background:currentColor;border-radius:2px;
+}
+.faq-ic::before{width:13px;height:1.5px}
+.faq-ic::after{width:1.5px;height:13px}
+.faq-item.open .faq-ic{transform:rotate(180deg);opacity:1}
+.faq-item.open .faq-ic::after{opacity:0}
+.faq-a{overflow:hidden;max-height:0;transition:max-height .55s var(--ease)}
+.faq-a p{margin:0;padding:0 40px 26px 0;font-size:14.5px;line-height:1.68;color:var(--muted);max-width:70ch}
+
+/* ---------- final cta ---------- */
+.final{
+  position:relative;overflow:hidden;
+  padding:clamp(90px,13vw,170px) 0;text-align:center;
+  border-top:1px solid var(--line-soft);
+}
+.final::before{
+  content:"";position:absolute;left:50%;top:50%;translate:-50% -50%;
+  width:1200px;height:700px;pointer-events:none;
+  background:radial-gradient(ellipse,rgba(216,178,94,.16),transparent 64%);
+  filter:blur(30px);
+}
+.final-inner{position:relative;z-index:2}
+.final h2{
+  font-size:clamp(32px,5.6vw,72px);line-height:1.02;letter-spacing:-.045em;
+  font-weight:600;margin:0 auto 26px;max-width:16ch;
+}
+.final .lead{margin:0 auto 34px}
+.final .btn-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.final .note{margin-top:26px;font-size:12.5px;color:var(--muted-2)}
+
+/* ---------- footer ---------- */
+.foot{padding:64px 0 48px;border-top:1px solid var(--line-soft);font-size:12.5px;color:var(--muted-2)}
+.foot-top{display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;margin-bottom:44px}
+.foot-brand{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#c9c9cf;font-weight:600}
+.foot-cols{display:flex;gap:clamp(32px,6vw,80px);flex-wrap:wrap}
+.foot-col h5{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#7f7f88;margin:0 0 14px;font-weight:600}
+.foot-col a{display:block;padding:5px 0;color:var(--muted);transition:color .25s}
+.foot-col a:hover{color:var(--text)}
+.legal{
+  border-top:1px solid var(--line-soft);padding-top:26px;
+  line-height:1.7;max-width:78ch;font-size:11.5px;color:#5c5c64;
+}
+.legal strong{color:#8b8b93;font-weight:500}
+.age{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:26px;height:26px;border-radius:50%;border:1px solid #5c5c64;
+  font-size:10px;letter-spacing:0;margin-right:8px;vertical-align:-8px;color:#8b8b93;
+}
+
+/* ---------- sticky buy bar ---------- */
+.buybar{
+  position:fixed;left:0;right:0;bottom:0;z-index:90;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:12px clamp(16px,4vw,28px) calc(12px + env(safe-area-inset-bottom));
+  background:rgba(10,10,12,.86);
+  backdrop-filter:saturate(180%) blur(20px);
+  -webkit-backdrop-filter:saturate(180%) blur(20px);
+  border-top:1px solid var(--line-soft);
+  transform:translateY(110%);
+  transition:transform .6s var(--ease);
+}
+.buybar.show{transform:translateY(0)}
+.buybar .bb-t{font-size:13.5px;line-height:1.25}
+.buybar .bb-t b{display:block;font-weight:600;font-size:14px}
+.buybar .bb-t span{color:var(--muted-2);font-size:11.5px}
+.buybar .btn{height:42px;padding:0 22px;font-size:13.5px}
+@media(min-width:900px){.buybar{display:none}}
+@media(max-width:899px){body{padding-bottom:70px}}
+
+/* ---------- author ---------- */
+.author{padding:clamp(80px,10vw,130px) 0;border-top:1px solid var(--line-soft)}
+.author-grid{display:grid;grid-template-columns:.72fr 1.28fr;gap:clamp(32px,6vw,80px);align-items:center}
+.monogram{
+  aspect-ratio:1;border-radius:50%;
+  border:1px solid rgba(216,178,94,.32);
+  display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle at 50% 30%,rgba(216,178,94,.14),transparent 62%);
+  font-size:clamp(44px,6vw,88px);font-weight:600;letter-spacing:-.05em;
+  color:var(--gold-lt);max-width:320px;
+}
+.author-copy p{font-size:15.5px;line-height:1.7;color:var(--muted);margin:0 0 18px;max-width:52ch}
+.author-copy p:last-child{margin-bottom:0}
+@media(max-width:800px){.author-grid{grid-template-columns:1fr}.monogram{max-width:160px}}
+
+/* ---------- modal ---------- */
+.modal{
+  position:fixed;inset:0;z-index:200;display:none;
+  align-items:center;justify-content:center;padding:20px;
+}
+.modal.open{display:flex}
+.modal-bg{position:absolute;inset:0;background:rgba(0,0,0,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.modal-box{
+  position:relative;z-index:2;
+  width:min(720px,100%);max-height:84svh;overflow:auto;
+  background:#0d0d10;border:1px solid var(--line);
+  border-radius:26px;padding:clamp(28px,4vw,52px);
+  transform:translateY(16px) scale(.985);opacity:0;
+  transition:transform .5s var(--ease),opacity .4s;
+}
+.modal.open .modal-box{transform:none;opacity:1}
+.modal-close{
+  position:absolute;top:18px;right:18px;width:34px;height:34px;border-radius:50%;
+  background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;
+  transition:background .25s;
+}
+.modal-close:hover{background:rgba(255,255,255,.16)}
+.modal-close::before,.modal-close::after{
+  content:"";position:absolute;left:50%;top:50%;translate:-50% -50%;
+  width:13px;height:1.5px;background:#fff;border-radius:2px;
+}
+.modal-close::before{rotate:45deg}
+.modal-close::after{rotate:-45deg}
+.modal-box h3{font-size:clamp(22px,3vw,30px);letter-spacing:-.03em;margin:0 0 6px;font-weight:600}
+.modal-box .m-sub{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 26px}
+.modal-box p{font-size:15px;line-height:1.72;color:#b9b9c0;margin:0 0 18px}
+.modal-box p.drop::first-letter{
+  font-size:2.6em;line-height:.9;float:left;padding:4px 10px 0 0;color:var(--gold-lt);font-weight:600;
+}
+.modal-box .m-end{font-size:12px;color:var(--muted-2);border-top:1px solid var(--line-soft);padding-top:18px;margin-top:26px}
+</style>
+</head>
+<body id="top">
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">Marco<span>.</span>Reus</a>
+    <nav class="nav-links">
+      <a href="#book">Книга</a>
+      <a href="#inside">Содержание</a>
+      <a href="#formats">Форматы</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <a class="nav-cta" href="#formats">Купить</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap hero-inner">
+    <p class="eyebrow">Marco Reus · Книга</p>
+    <h1>Как заработать<br><span class="gold">на ставках</span></h1>
+    <p class="sub">От лудомана с опытом 8&nbsp;лет. <em>Мой путь. Мои ошибки. Моя система.</em></p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#formats">Купить книгу — 2 490 ₽</a>
+      <button class="btn btn-ghost" data-excerpt>Читать фрагмент</button>
+    </div>
+    <p class="hero-meta">240 страниц <span>·</span> 9 глав <span>·</span> 18+</p>
+
+    <div class="cover-stage">
+      <div class="cover-glow"></div>
+      <img src="images/cover.jpg" alt="Обложка книги «Как заработать на ставках» — Marco Reus" width="1024" height="1536">
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATEMENT ================= -->
+<section class="statement" id="book">
+  <div class="wrap">
+    <p class="quote reveal">За восемь лет я потерял больше, чем заработал. Эта книга — не про то, как выиграть. Она про то, как перестать проигрывать каждый день.</p>
+    <p class="quote-by reveal">Marco Reus</p>
+  </div>
+
+  <div class="wrap">
+    <div class="pillars reveal">
+      <article class="pillar">
+        <span class="num">01</span>
+        <h3>Мой путь</h3>
+        <p>Первая ставка в девятнадцать. Первый кредит — в двадцать два. Первый честный разговор с собой — в двадцать семь. Восемь лет я называл это стратегией.</p>
+      </article>
+      <article class="pillar">
+        <span class="num">02</span>
+        <h3>Мои ошибки</h3>
+        <p>Догон, иллюзия контроля, «сегодня точно зайдёт». Каждую ошибку я разбираю на цифрах — с суммами, скриншотами и последствиями, которые они мне стоили.</p>
+      </article>
+      <article class="pillar">
+        <span class="num">03</span>
+        <h3>Моя система</h3>
+        <p>Банкролл, оценка ценности, учёт и стоп-правила. Без «секретных схем» и без обещаний лёгких денег — только ремесло, в котором можно перестать терять.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NUMBERS ================= -->
+<section class="numbers">
+  <div class="wrap">
+    <div class="numbers-grid">
+      <div class="stat reveal"><div class="v">8</div><div class="k">лет ставок, о которых обычно не рассказывают</div></div>
+      <div class="stat reveal"><div class="v">9</div><div class="k">глав — от первой ставки до выхода из ямы</div></div>
+      <div class="stat reveal"><div class="v">240</div><div class="k">страниц без воды и мотивационного шума</div></div>
+      <div class="stat reveal"><div class="v gold">0</div><div class="k">обещаний гарантированного дохода</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MODES ================= -->
+<section class="modes">
+  <div class="wrap">
+
+    <div class="mode-row reveal">
+      <div class="mode-copy">
+        <h3>Три части.<br>Одна честная история.</h3>
+        <p>Книга разбита на три части, и читать их лучше по порядку. Сначала — как я в это попал. Потом — что именно я делал не так, с цифрами на руках. И только в конце — система, которую я собрал из чужих ошибок и своих.</p>
+        <div class="chips">
+          <span class="chip">Мой путь</span>
+          <span class="chip">Мои ошибки</span>
+          <span class="chip">Моя система</span>
+        </div>
+      </div>
+      <div class="mode-visual">
+        <div class="big-num"><div class="v gold">8</div><div class="k">лет опыта</div></div>
+      </div>
+    </div>
+
+    <div class="mode-row flip reveal">
+      <div class="mode-copy">
+        <h3>Цифры вместо<br>обещаний.</h3>
+        <p>В книге нет историй про «поднялся с тысячи до миллиона за месяц». Вместо них — расчёты: маржа букмекера, вероятность, матожидание ставки и то, почему большинство стратегий из интернета математически не работают.</p>
+        <p>Каждая глава заканчивается коротким блоком «что я понял» — без пафоса.</p>
+      </div>
+      <div class="mode-visual">
+        <div class="term">
+          <div><span class="d">// почему большинство проигрывает</span></div>
+          <div><span class="w">маржа букмекера</span> <span class="g">≈ 5–8%</span></div>
+          <div><span class="w">нужное преимущество</span> <span class="g">+7%</span></div>
+          <div><span class="r">флэт с «чуйкой»</span> <span class="d">→ минус</span></div>
+          <div><span class="r">догон</span> <span class="d">→ банкротство</span></div>
+          <div><span class="w">учёт + лимиты</span> <span class="g">= контроль</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- ================= CONTENTS ================= -->
+<section class="contents" id="inside">
+  <div class="wrap">
+    <p class="eyebrow reveal">Содержание</p>
+    <h2 class="h2 reveal">Девять глав.<br>Ни одной лишней.</h2>
+    <p class="lead reveal">Полное оглавление — чтобы вы понимали, за что платите.</p>
+
+    <div class="toc reveal">
+      <div class="toc-item">
+        <button class="toc-head"><span class="toc-n">01</span><span class="toc-t">Первая ставка</span><span class="toc-plus"></span></button>
+        <div class="toc-body"><p>Как всё началось: девятнадцать лет, сто рублей и ощущение, что я наконец нашёл способ получать деньги из воздуха. Что именно в этом ощущении было ложью.</p></div>
+      </div>
+      <div class="toc-item">
+        <button class="toc-head"><span class="toc-n">02</span><span class="toc-t">Как я не заметил, что болен</span><span class="toc-plus"></span></button>
+        <div class="toc-body"><p>Восемь лет — это не «опыт», это диагноз. Признаки лудомании по пунктам, чек-лист самопроверки и момент, когда ставки перестали быть развлечением и стали способом закрыть предыдущую ставку.</p></div>
+      </div>
+      <div class="toc-item">
+        <button class="toc-head"><span class="toc-n">03</span><span class="toc-t">Банкролл</span><span class="toc-plus"></span></button>
+        <div class="toc-body"><p>Деньги, которых не жалко. Сколько выделять, как считать в процентах, почему нельзя докладывать «ещё немного» и что происходит с человеком, который ставит деньги на еду.</p></div>
+      </div>
+      <div class="toc-item">
+        <button class="toc-head"><span class="toc-n">04</span><span class="toc-t">Математика</span><span class="toc-plus"></span></button>
+        <div class="toc-body"><p>Маржа, вероятность, матожидание. Простой язык и конкретные расчёты: почему коэффициент 1.85 — это не «почти два», и сколько на самом деле стоит одна «уверенная» ставка.</p></div>
+      </div>
+      <div class="toc-item">
+        <button class="toc-head"><span class="toc-n">05</span><span class="toc-t">Ценность ставки</span><span class="toc-plus"></span></button>
+        <div class="toc-body"><p>Как искать линии, где цена расходится с реальностью, и как отличить собственную оценку от самообмана. Плюс мой шаблон для сравнения коэффициентов.</p></div>
+      </div>
+      <div class="toc-item">
+        <button class="toc-head"><span class="toc-n">06</span><span class="toc-t">Стратегии</span><span class="toc-plus"></span></button>
+        <div class="toc-body"><p>Флэт, процент от банка, догон, лесенка. Что из этого работает, что работает только на дистанции, а что гарантированно обнуляет счёт — с примерами серий из собственного блокнота.</p></div>
+      </div>
+      <div class="toc-item">
+        <button class="toc-head"><span class="toc-n">07</span><span class="toc-t">Дисциплина и учёт</span><span class="toc-plus"></span></button>
+        <div class="toc-body"><p>Моя таблица учёта, правила на день, лимиты на неделю, стоп-лосс. И главное — что делать через десять минут после крупного проигрыша, когда логика отключается.</p></div>
+      </div>
+      <div class="toc-item">
+        <button class="toc-head"><span class="toc-n">08</span><span class="toc-t">Чек-лист перед ставкой</span><span class="toc-plus"></span></button>
+        <div class="toc-body"><p>Девять вопросов, на которые нужно ответить «да» до того, как нажать кнопку. Если хотя бы один ответ отрицательный — ставки не будет. Распечатать и повесить рядом.</p></div>
+      </div>
+      <div class="toc-item">
+        <button class="toc-head"><span class="toc-n">09</span><span class="toc-t">Как выйти, если уже в яме</span><span class="toc-plus"></span></button>
+        <div class="toc-body"><p>Долги, кредиты, разговоры с близкими. Пошаговый план на первые тридцать дней, и честный ответ на вопрос, который мне задают чаще всего: можно ли вообще остановиться.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FORMATS ================= -->
+<section class="formats" id="formats">
+  <div class="wrap">
+    <p class="eyebrow reveal">Форматы</p>
+    <h2 class="h2 reveal">Выберите<br>свою версию.</h2>
+    <p class="lead reveal">Электронная версия приходит на почту сразу после оплаты. Печатную отправляем в течение 48 часов.</p>
+
+    <div class="cards">
+      <article class="card reveal">
+        <h4>Электронная</h4>
+        <p class="desc">PDF + EPUB. Читается на телефоне, планшете и в любой читалке.</p>
+        <div class="price">990 <small>₽</small></div>
+        <ul>
+          <li>Мгновенная доставка на почту</li>
+          <li>Обновления файла навсегда</li>
+          <li>Без водяных знаков</li>
+        </ul>
+        <div class="btn-row"><a class="btn btn-ghost" href="#buy">Купить</a></div>
+      </article>
+
+      <article class="card best reveal">
+   eal">Электронная версия приходит на почту сразу после оплаты. Печатную отправляем в течение 48 часов.</p>
+
+    <div class="cards">
+      <article class="card reveal">
+        <h4>Электронная</h4>
+        <p class="desc">PDF + EPUB. Читается на телефоне, планшете и в любой читалке.</p>
+        <div class="price">990 <small>₽</small></div>
+        <ul>
+          <li>Мгновенная доставка на почту</li>
+          <li>Обновления файла навсегда</li>
+          <li>Без водяных знаков</li>
+        </ul>
+        <div class="btn-row"><a class="btn btn-ghost" href="#buy">Купить</a></div>
+      </article>
+
+      <article class="card best reveal">
+        <h4>Печатная</h4>
+        <p class="desc">Твёрдый переплёт, чёрная обложка с золотом, ляссе.</p>
+        <div class="price">2 490 <small>₽</small></div>
+        <ul>
+          <li>Доставка по России за 2–3 дня</li>
+          <li>Электронная версия в подарок</li>
+          <li>Можно оплатить при получении</li>
+        </ul>
+        <div class="btn-row"><a class="btn btn-primary" href="#buy">Купить</a></div>
+      </article>
+
+      <article class="card reveal">
+        <h4>Печатная + аудио</h4>
+        <p class="desc">Книга плюс аудиоверсия, которую начитал я сам.</p>
+        <div class="price">3 490 <small>₽</small></div>
+        <ul>
+          <li>Всё из печатной версии</li>
+          <li>Аудио без ограничений по времени</li>
+          <li>Закрытый разбор в Telegram</li>
+        </ul>
+        <div class="btn-row"><a class="btn btn-ghost" href="#buy">Купить</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AUTHOR ================= -->
+<section class="author">
+  <div class="wrap">
+    <div class="author-grid">
+      <div class="monogram reveal">MR</div>
+      <div class="author-copy reveal">
+        <p class="eyebrow">Об авторе</p>
+        <h2 class="h2" style="font-size:clamp(28px,3.6vw,46px);margin-bottom:22px">Marco Reus</h2>
+        <p>Восемь лет ставок. Несколько кредитов, один развод с банком, полтора года попыток «отыграться» и таблица, в которую я записывал каждую ставку — включая те, о которых не хотел помнить.</p>
+        <p>Сейчас я не продаю прогнозы и не веду закрытый канал. Я написал книгу, которую сам хотел прочитать в девятнадцать: без романтики, без «секретных схем» и без вранья о том, что это легко.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section class="reviews">
+  <div class="wrap">
+    <p class="eyebrow reveal">Отзывы</p>
+    <h2 class="h2 reveal">Читают те,<br>кто уже проиграл.</h2>
+
+    <div class="rev-grid">
+      <article class="rev reveal">
+        <p>«Брал из любопытства, ждал очередную книгу про “заработок”. Открыл главу про банкролл и понял, что за год не вёл учёт ни разу. Это было неприятнее, чем все мои проигрыши.»</p>
+        <div class="who"><b>Антон</b>34 года · Москва</div>
+      </article>
+      <article class="rev reveal">
+        <p>«Первые две части читаются как чей-то дневник, от которого хочется отвести взгляд. Третья — рабочая. Ни разу за 240 страниц никто не пообещал мне лёгких денег. За это отдельное спасибо.»</p>
+        <div class="who"><b>Дмитрий</b>26 лет · Казань</div>
+      </article>
+      <article class="rev reveal">
+        <p>«Я психолог и работаю с зависимостями. Рекомендую клиентам именно из-за главы про выход из ямы — там нет морализаторства, только шаги и сроки. Редкий случай честного текста.»</p>
+        <div class="who"><b>Ирина</b>41 год · психолог</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <p class="eyebrow reveal">Вопросы</p>
+    <h2 class="h2 reveal">Без мелкого<br>шрифта.</h2>
+
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q">Это очередная книга про «секретные схемы»?<span class="faq-ic"></span></button>
+        <div class="faq-a"><p>Нет. В книге нет договорных матчей, «договорняков от инсайдеров» и схем, которыми торгуют в Telegram. Есть математика букмекерской маржи, учёт, дисциплина и восемь лет ошибок, разобранных по полкам.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Гарантирует ли книга доход?<span class="faq-ic"></span></button>
+        <div class="faq-a"><p>Нет, и любая книга, которая это обещает, врёт. Ставки — деятельность с отрицательным матожиданием для игрока. Книга помогает понять, как устроена эта математика, где вы теряете и как выйти из игры или ограничить её так, чтобы она не разрушила вашу жизнь. Это не гарантия прибыли.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Подойдёт ли новичку?<span class="faq-ic"></span></button>
+        <div class="faq-a"><p>Да, но читать стоит по порядку. Первые главы — про то, как не начать. Если вы пока не ставите, эта книга сэкономит вам больше денег, чем любая стратегия.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Нужен ли большой банк?<span class="faq-ic"></span></button>
+        <div class="faq-a"><p>Нет. Все расчёты в книге даны в процентах от банкролла, а не в абсолютных суммах. Глава про банкролл одинаково работает и для суммы, которая помещается в карман, и для крупного счёта.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Как я получу книгу?<span class="faq-ic"></span></button>
+        <div class="faq-a"><p>Электронная версия — письмом на почту в течение минуты после оплаты. Печатная — курьером или в пункт выдачи, отправка в течение 48 часов, трек-номер придёт в том же письме.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Есть ли возврат?<span class="faq-ic"></span></button>
+        <div class="faq-a"><p>На электронную версию — 14 дней без вопросов. На печатную — по закону о защите прав потребителей, если книга не была в употреблении. Нам проще вернуть деньги, чем убеждать.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL ================= -->
+<section class="final" id="buy">
+  <div class="wrap final-inner">
+    <h2 class="reveal">Восемь лет.<br>Одна книга.</h2>
+    <p class="lead reveal">Дешевле, чем одна ваша вечерняя ставка. И заметно полезнее.</p>
+    <div class="btn-row reveal">
+      <a class="btn btn-primary" href="#formats">Купить — от 990 ₽</a>
+      <button class="btn btn-ghost" data-excerpt>Читать фрагмент</button>
+    </div>
+    <p class="note reveal">Оплата картой · Доставка по России и СНГ · 18+</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand">Marco<span style="color:var(--gold)">.</span>Reus</div>
+        <p style="margin:14px 0 0;max-width:32ch;line-height:1.65">Книга «Как заработать на ставках». Мой путь. Мои ошибки. Моя система.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h5>Книга</h5>
+          <a href="#book">О книге</a>
+          <a href="#inside">Содержание</a>
+          <a href="#formats">Форматы</a>
+          <a href="#buy">Купить</a>
+        </div>
+        <div class="foot-col">
+          <h5>Помощь</h5>
+          <a href="#faq">Вопросы и ответы</a>
+          <a href="#">Доставка и оплата</a>
+          <a href="#">Возврат</a>
+          <a href="#">Написать нам</a>
+        </div>
+        <div class="foot-col">
+          <h5>Документы</h5>
+          <a href="#">Оферта</a>
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Реквизиты</a>
+        </div>
+      </div>
+    </div>
+    <div class="legal">
+      <p style="margin:0 0 12px"><span class="age">18+</span><strong>Ставки связаны с риском потери денег.</strong> Книга носит информационно-образовательный характер и не является финансовой, инвестиционной или медицинской рекомендацией, а также призывом к участию в азартных играх. Автор не гарантирует получение дохода. Если вы чувствуете, что не контролируете игру, обратитесь за помощью к специалисту.</p>
+      <p style="margin:0">© 2026 Marco Reus. Все права защищены.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- sticky mobile bar -->
+<div class="buybar" id="buybar">
+  <div class="bb-t"><b>Как заработать на ставках</b><span>от 990 ₽ · 18+</span></div>
+  <a class="btn btn-primary" href="#formats">Купить</a>
+</div>
+
+<!-- excerpt modal -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Фрагмент книги">
+  <div class="modal-bg" data-close></div>
+  <div class="modal-box">
+    <button class="modal-close" aria-label="Закрыть" data-close></button>
+    <p class="m-sub">Фрагмент · Глава 3</p>
+    <h3>Банкролл</h3>
+    <p class="drop">Первый раз я проиграл сумму, которую не мог себе позволить, в двадцать два года. Не потому, что не умел считать. Я умел. Я считал всё: коэффициенты, вероятности, форму. Я просто ни разу не посчитал, сколько денег у меня есть на самом деле и сколько из них я имею право потерять.</p>
+    <p>Банкролл — это не «бюджет на ставки». Это деньги, которые не касаются ни аренды, ни еды, ни лекарств, ни долгов. Сумма, потеря которой не изменит ни одну строчку вашей жизни. Если такой суммы нет — банкролла нет, и ставить нечем.</p>
+    <p>Звучит очевидно. Восемь лет я нарушал это правило каждый месяц и каждый раз находил себе объяснение. В этой главе — расчёт, который я теперь делаю до, а не после.</p>
+    <p class="m-end">Полный текст — 240 страниц, 9 глав. Печатная версия от 2 490 ₽.</p>
+  </div>
+</div>
+
+<script>
+(() => {
+  const nav = document.getElementById('nav');
+  const bar = document.getElementById('buybar');
+  const hero = document.querySelector('.hero');
+
+  // nav + sticky bar state
+  const onScroll = () => {
+    const y = window.scrollY;
+    nav.classList.toggle('scrolled', y > 8);
+    const heroBottom = hero.getBoundingClientRect().bottom;
+    bar.classList.toggle('show', heroBottom < 80);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // reveal on scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          e.target.style.transitionDelay = Math.min(i * 70, 280) + 'ms';
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in'));
+  }
+
+  // accordions (toc + faq)
+  const bindAccordion = (itemSel, headSel, bodySel, openSel) => {
+    document.querySelectorAll(itemSel).forEach(item => {
+      const head = item.querySelector(headSel);
+      const body = item.querySelector(bodySel);
+      if (!head || !body) return;
+      head.setAttribute('aria-expanded', 'false');
+      head.addEventListener('click', () => {
+        const isOpen = item.classList.contains(openSel);
+        // close siblings
+        item.parentElement.querySelectorAll('.' + openSel).forEach(sib => {
+          if (sib === item) return;
+          sib.classList.remove(openSel);
+          const sb = sib.querySelector(headSel);
+          if (sb) sb.setAttribute('aria-expanded', 'false');
+          const b = sib.querySelector(bodySel);
+          if (b) b.style.maxHeight = '0px';
+        });
+        item.classList.toggle(openSel, !isOpen);
+        head.setAttribute('aria-expanded', String(!isOpen));
+        body.style.maxHeight = isOpen ? '0px' : body.scrollHeight + 'px';
+      });
+    });
+  };
+  bindAccordion('.toc-item', '.toc-head', '.toc-body', 'open');
+  bindAccordion('.faq-item', '.faq-q', '.faq-a', 'open');
+
+  // modal
+  const modal = document.getElementById('modal');
+  const openModal = () => {
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  };
+  const closeModal = () => {
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+  };
+  document.querySelectorAll('[data-excerpt]').forEach(b => b.addEventListener('click', openModal));
+  modal.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', closeModal));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+  // smooth anchor scroll with nav offset
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', (e) => {
+      const id = a.getAttribute('href');
+      if (id.length < 2) return;
+      const t = document.querySelector(id);
+      if (!t) return;
+      e.preventDefault();
+      const top = t.getBoundingClientRect().top + window.scrollY - 52;
+      window.scrollTo({ top, behavior: 'smooth' });
+    });
+  });
+
+  // subtle mouse parallax on hero cover
+  const stage = document.querySelector('.cover-stage');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (stage && !reduce && window.matchMedia('(hover:hover)').matches) {
+    hero.addEventListener('mousemove', (e) => {
+      const cx = (e.clientX / window.innerWidth - .5);
+      const cy = (e.clientY / window.innerHeight - .5);
+      stage.style.transform = `translate3d(${cx * 14}px, ${cy * 10}px, 0) rotateY(${cx * 5}deg) rotateX(${-cy * 4}deg)`;
+    });
+    hero.addEventListener('mouseleave', () => { stage.style.transform = ''; });
+    stage.style.transition = 'transform .7s cubic-bezier(.16,1,.3,1)';
+  }
+})();
+</script>
+</body>
+</html>
